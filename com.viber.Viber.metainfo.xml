@@ -36,6 +36,10 @@
     </screenshot>
   </screenshots>
 
+  <branding>
+    <color type="primary" scheme_preference="light">#F97A4E</color>
+    <color type="primary" scheme_preference="dark">#4E4879</color>
+  </branding>
   <categories>
     <category>Network</category>
     <category>InstantMessaging</category>
@@ -65,6 +69,7 @@
   </content_rating>
 
   <releases>
+    <release version="29.7.0.15" date="2026-12-01"/>
     <release version="29.4.0.7" date="2026-11-05"/>
   </releases>
 </component>
