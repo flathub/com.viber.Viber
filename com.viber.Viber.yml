@@ -22,7 +22,8 @@ finish-args:
   - --persist=.ViberPC
   - --filesystem=~/.ViberPC
   - --talk-name=org.kde.StatusNotifierWatcher
-  - --talk-name=org.freedesktop.ScreenSaver
+  # the runtime has no cursor themes, use the host ones
+  - --env=XCURSOR_PATH=/run/host/user-share/icons:/run/host/share/icons
 
 cleanup:
   - /include
@@ -91,9 +92,9 @@ modules:
     sources:
       - type: extra-data
         filename: viber.deb
-        url: https://download.cdn.viber.com/desktop/Linux/29.4.0/viber.deb
-        sha256: 34b3c18f5d441a9813066811d037e971e1207d439c246766abd28e185a7ecd37
-        size: 146838584
+        url: https://download.cdn.viber.com/desktop/Linux/29.7.0/viber.deb
+        sha256: 74024c7f1becba6f0d838641eb94289b3cdc4e840b4cb583a6f4ec5e95825bcb
+        size: 147863464
         x-checker-data:
           type: json
           url: https://download.cdn.viber.com/desktop/Linux/latest.json
