@@ -65,6 +65,9 @@
   </content_rating>
 
   <releases>
+    <release version="29.7.0.15" date="2026-12-01">
+      <description></description>
+    </release>
     <release version="29.4.0.7" date="2026-11-05"/>
   </releases>
 </component>
